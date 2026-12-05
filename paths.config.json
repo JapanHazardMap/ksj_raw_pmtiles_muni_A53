@@ -1,11 +1,11 @@
 {
   "config": {
     "excludeMergePMTiles": false,
-    "excludePublicRepo": true,
-    "excludeGitHubReleases": true,
-    "excludeCatalogJson": true,
-    "excludeViewerData": true,
-    "excludeGitManagement": true
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
   },
   "history": [
     {
